@@ -25,11 +25,11 @@ remains undisturbed.
 The processes identified by their PIDs are game servers: each holds a game
 struct as its state. Multiple games can be played simultaneously.
 
-You can click on the image below for a clearer view if on GitHub.
+If on GitHub, you can click on the image below to enlarge it.
 
-## ![engine_app](images/hangman_engine_app.png)
+#### ![engine_app](images/hangman_engine_app.png)
 
-## Note
+#### Note
 
 Package [Hangman Text Client](https://hex.pm/packages/hangman_text_client) uses
 `hangman_engine` as a dependency to play the _Hangman Game_ in the console.
